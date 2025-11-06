@@ -3,3 +3,4 @@ Hello again
 Последняя линия в главной
 Последняя линия в my_second_branch
 
+Hello from main repository
